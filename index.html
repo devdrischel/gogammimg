@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Go Gamming - Loja Virtual</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Syne+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Seção Cabeçalho -->
+  <header>
+    <h1>Go Gamming</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Seção Carrinho -->
+  <section id="carrinho" class="carrinho">
+    <h2>Carrinho de Compras</h2>
+    <ul id="lista-carrinho"></ul>
+    <p id="total">Total: R$ 0,00</p>
+    <button id="limpar-carrinho">Esvaziar Carrinho</button>
+  </section>
+
+  <!-- Seção Sobre -->
+  <section id="sobre" class="sobre">
+    <div class="container">
+      <div class="imagem-loja">
+        <img src="https://placehold.co/800x500/0b0b0b/00ffbb?text=Loja+Go+Gamming" alt="Imagem da loja Go Gamming">
+      </div>
+      <div class="texto-loja">
+        <h2>Sobre a Go Gamming</h2>
+        <p>A <strong>Go Gamming</strong> nasceu da paixão por tecnologia e entretenimento. Aqui você encontra periféricos, componentes e acessórios gamer de última geração.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Produtos -->
+  <section id="produtos" class="produtos">
+    <h2>Nossos Produtos</h2>
+    <div class="lista-produtos">
+
+      <div class="produto">
+        <img src="https://placehold.co/400x300/111111/00ffbb?text=Teclado+Gamer+RGB" alt="Teclado Gamer RGB">
+        <h3>Teclado Gamer RGB</h3>
+        <p>Design ergonômico, iluminação personalizável e switches mecânicos.</p>
+        <p class="preco">R$ 399,90</p>
+        <button type="button">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="https://placehold.co/400x300/111111/00ffbb?text=Headset+7.1" alt="Headset Surround 7.1">
+        <h3>Headset Surround 7.1</h3>
+        <p>Som imersivo, microfone retrátil e conforto para longas partidas.</p>
+        <p class="preco">R$ 499,90</p>
+        <button type="button">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="https://placehold.co/400x300/111111/00ffbb?text=Mouse+Gamer" alt="Mouse Gamer 16000 DPI">
+        <h3>Mouse Gamer 16000 DPI</h3>
+        <p>Precisão e controle absoluto com sensor óptico de alto desempenho.</p>
+        <p class="preco">R$ 299,90</p>
+        <button type="button">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="https://placehold.co/400x300/111111/00ffbb?text=Cadeira+Gamer" alt="Cadeira Gamer Reclinável">
+        <h3>Cadeira Gamer Reclinável</h3>
+        <p>Conforto e durabilidade com estrutura reforçada e apoio lombar ajustável.</p>
+        <p class="preco">R$ 1.299,90</p>
+        <button type="button">Adicionar ao carrinho</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Seção Contato -->
+  <section id="contato" class="contato">
+    <h2>Entre em Contato</h2>
+    <form id="form-contato">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="email" id="email" placeholder="Seu e-mail" required>
+      <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+  </section>
+
+  <!-- Seção Rodapé -->
+  <footer>
+    <p>Desenvolvido por <strong>Diana Drischel</strong></p>
+    <p class="github-link">GitHub – <a href="https://github.com/devdrischel" target="_blank">devdrischel</a></p>
+    <p class="copy">© 2025 Go Gamming </p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Syne+Mono&display=swap');
+
+:root {
+  --cor-fundo: #0b0b0b;
+  --cor-primaria: #00ffbb;
+  --cor-secundaria: #1f1f1f;
+  --cor-texto: #ffffff;
+  --cor-detalhe: #999999;
+  --cor-botao-hover: #00cc99;
+}
+
+/* Seção Geral */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+}
+
+/* Seção Cabeçalho */
+header {
+  background-color: var(--cor-secundaria);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid var(--cor-primaria);
+}
+
+header h1 {
+  font-family: 'Lexend Giga', sans-serif;
+  font-size: 2rem;
+  color: var(--cor-primaria);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 10px;
+}
+
+nav a {
+  color: var(--cor-texto);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--cor-primaria);
+  text-shadow: 0 0 10px var(--cor-primaria);
+}
+
+/* Seção Carrinho */
+.carrinho {
+  background-color: #111;
+  padding: 20px;
+  margin: 30px auto;
+  width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 255, 187, 0.3);
+}
+
+.carrinho h2 {
+  color: var(--cor-primaria);
+  font-family: 'Lexend Giga', sans-serif;
+  margin-bottom: 10px;
+}
+
+.carrinho ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.carrinho li {
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ccc;
+}
+
+.carrinho button {
+  background: var(--cor-primaria);
+  color: #000;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.carrinho button:hover {
+  background: var(--cor-botao-hover);
+}
+
+/* Seção Sobre */
+.sobre .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 50px 20px;
+  gap: 40px;
+}
+
+.sobre img {
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 255, 187, 0.3);
+}
+
+.sobre .texto-loja {
+  max-width: 500px;
+}
+
+.sobre h2 {
+  font-family: 'Lexend Giga', sans-serif;
+  color: var(--cor-primaria);
+  margin-bottom: 15px;
+}
+
+/* Seção Produtos */
+.produtos {
+  background-color: var(--cor-secundaria);
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.produtos h2 {
+  font-family: 'Lexend Giga', sans-serif;
+  color: var(--cor-primaria);
+  margin-bottom: 30px;
+}
+
+.lista-produtos {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.produto {
+  background-color: #111;
+  border: 1px solid #222;
+  border-radius: 12px;
+  width: 23%;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.produto:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 15px rgba(0, 255, 187, 0.4);
+}
+
+.produto img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.produto h3 {
+  font-family: 'Lexend Giga', sans-serif;
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+.produto p {
+  font-size: 0.9rem;
+  color: var(--cor-detalhe);
+}
+
+.preco {
+  font-family: 'Syne Mono', monospace;
+  color: var(--cor-primaria);
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+button {
+  background-color: var(--cor-primaria);
+  color: #000;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: var(--cor-botao-hover);
+}
+
+/* Seção Contato */
+.contato {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: var(--cor-fundo);
+}
+
+.contato h2 {
+  font-family: 'Lexend Giga', sans-serif;
+  color: var(--cor-primaria);
+  margin-bottom: 20px;
+}
+
+.contato form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.contato input,
+.contato textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  border: 1px solid var(--cor-primaria);
+  border-radius: 8px;
+  background-color: #111;
+  color: var(--cor-texto);
+}
+
+.contato button {
+  background-color: var(--cor-primaria);
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contato button:hover {
+  background-color: var(--cor-botao-hover);
+}
+
+/* Seção Rodapé */
+footer {
+  background-color: var(--cor-secundaria);
+  text-align: center;
+  padding: 25px 10px;
+  border-top: 2px solid var(--cor-primaria);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+footer strong {
+  color: var(--cor-primaria);
+}
+
+footer a {
+  color: var(--cor-primaria);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer .github-link {
+  margin-top: 5px;
+  font-size: 0.9rem;
+  color: var(--cor-detalhe);
+}
+
+footer .copy {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: var(--cor-detalhe);
+}
+
+/* Seção Responsividade */
+@media (max-width: 1023px) {
+  .sobre .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sobre img {
+    width: 80%;
+  }
+
+  .produto {
+    width: 45%;
+  }
+}
+
+@media (max-width: 640px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .lista-produtos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .produto {
+    width: 90%;
+  }
+}
